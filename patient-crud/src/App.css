@@ -1,0 +1,217 @@
+.add-btn {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+.container {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+.add-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px white;
+}
+
+.back-btn {
+  background: #333;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: black;
+}
+
+.form-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  color: black;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Header Layout */
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* Center Table */
+.table-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Table Styling */
+table {
+  width: 70%;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  border-collapse: collapse;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+th {
+  background: #222;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #f4f4f4;
+}
+
+tr:hover {
+  background: #e8f0ff;
+  transition: 0.3s;
+}
+/* Center Page */
+.center-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modern Card */
+.modern-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  animation: fadeSlide 0.4s ease;
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* Input Group */
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Modern Inputs */
+.modern-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.modern-input:focus {
+  border-color: #0072ff;
+  box-shadow: 0 0 10px rgba(0, 114, 255, 0.3);
+  outline: none;
+}
+
+/* Button Row */
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* Modern Primary Button */
+.modern-btn {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modern-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 114, 255, 0.4);
+}
+
+/* Modern Back Button */
+.modern-back {
+  background: #333;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modern-back:hover {
+  background: black;
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Center the search ABOVE the table */
+.search-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+}
+
+/* Stylish centered search box */
+.premium-search {
+  width: 320px;
+  padding: 12px 20px;
+  border-radius: 40px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Smooth expand animation */
+.premium-search:focus {
+  width: 420px;
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 114, 255, 0.6);
+}
